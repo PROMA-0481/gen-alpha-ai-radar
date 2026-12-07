@@ -1,0 +1,9 @@
+category,total,earlier_6m,recent_6m,share_earlier_%,share_recent_%,growth,weak_signal,news_earlier_6m,news_recent_6m,news_share_earlier_%,news_share_recent_%,news_agrees
+learning_education,723,80,75,30.9,33.6,1.09,False,4,32,2.8,6.4,True
+language_literacy,211,25,30,9.7,13.5,1.39,True,1,3,0.7,0.6,False
+child_safety,350,56,63,21.6,28.3,1.31,False,24,116,16.9,23.1,True
+privacy_data,168,24,33,9.3,14.8,1.59,True,2,9,1.4,1.8,True
+mental_health,333,74,99,28.6,44.4,1.55,False,8,9,5.6,1.8,False
+ai_companions_toys,196,58,51,22.4,22.9,1.02,False,11,17,7.7,3.4,False
+cognitive_dependency,286,57,45,22.0,20.2,0.92,False,2,3,1.4,0.6,False
+regulation_policy,189,30,37,11.6,16.6,1.43,True,10,82,7.0,16.3,True

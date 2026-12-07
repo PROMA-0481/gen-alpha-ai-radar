@@ -1,0 +1,9 @@
+category,signal_type,news_earlier_6m,news_recent_6m,news_share_earlier_%,news_share_recent_%,news_agrees
+learning_education,no signal,1,26,2.0,7.2,True
+language_literacy,weak signal (strong evidence),0,3,0.0,0.8,True
+child_safety,strengthening trend,9,87,18.0,24.2,True
+privacy_data,weak signal (strong evidence),0,7,0.0,1.9,True
+mental_health,strengthening trend,4,6,8.0,1.7,False
+ai_companions_toys,no signal,5,10,10.0,2.8,False
+cognitive_dependency,no signal,0,3,0.0,0.8,True
+regulation_policy,weak signal (strong evidence),7,52,14.0,14.4,True
